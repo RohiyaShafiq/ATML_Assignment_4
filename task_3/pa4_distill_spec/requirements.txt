@@ -1,0 +1,8 @@
+# Colab already ships torch / numpy / pandas / matplotlib / scipy. Pins required by the assignment:
+transformers==4.57.1
+huggingface_hub==0.36.2
+peft==0.17.1
+datasets>=3,<5
+scipy
+pandas
+matplotlib

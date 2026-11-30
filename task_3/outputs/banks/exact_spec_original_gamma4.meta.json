@@ -1,0 +1,17 @@
+{
+  "name": "exact_spec_original_gamma4",
+  "kind": "spec",
+  "producing_checkpoint": "original_draft+target_exact_spec_g4",
+  "gamma": 4,
+  "target": "Qwen/Qwen2.5-1.5B-Instruct",
+  "draft": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_prompts": 120,
+  "n_records": 3476,
+  "output_tokens": 11899,
+  "accepted_over_examined": 0.9027108433734939,
+  "seconds": 428.3266999839998,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "repetition_penalty": 1.0,
+  "seed_rule": "6304 + 10007*prompt_index + crc32(bank_name) % 100003"
+}

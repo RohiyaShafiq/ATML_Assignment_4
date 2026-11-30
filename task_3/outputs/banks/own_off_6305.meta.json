@@ -1,0 +1,17 @@
+{
+  "name": "own_off_6305",
+  "kind": "single",
+  "producing_checkpoint": "merged_off_6305",
+  "gamma": null,
+  "target": "/kaggle/working/pa4_distill_spec/outputs/checkpoints/merged_off_6305",
+  "draft": null,
+  "n_prompts": 120,
+  "n_records": 3352,
+  "output_tokens": 11711,
+  "accepted_over_examined": null,
+  "seconds": 336.96137753199946,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "repetition_penalty": 1.0,
+  "seed_rule": "6304 + 10007*prompt_index + crc32(bank_name) % 100003"
+}

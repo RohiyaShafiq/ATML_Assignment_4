@@ -1,0 +1,17 @@
+{
+  "name": "pure_teacher",
+  "kind": "single",
+  "producing_checkpoint": "Qwen/Qwen2.5-1.5B-Instruct",
+  "gamma": null,
+  "target": "Qwen/Qwen2.5-1.5B-Instruct",
+  "draft": null,
+  "n_prompts": 120,
+  "n_records": 3478,
+  "output_tokens": 11635,
+  "accepted_over_examined": null,
+  "seconds": 397.50485636099984,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "repetition_penalty": 1.0,
+  "seed_rule": "6304 + 10007*prompt_index + crc32(bank_name) % 100003"
+}

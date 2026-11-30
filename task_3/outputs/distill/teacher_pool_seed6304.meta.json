@@ -1,0 +1,20 @@
+{
+  "seed": 6304,
+  "teacher_generation_seconds": 109.0274522740001,
+  "tokens_generated": 43150,
+  "n_responses": 880,
+  "per_category_responses": {
+    "math": 176,
+    "short": 704
+  },
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "caps": {
+    "math": 192,
+    "short": 32
+  },
+  "batch_sizes": {
+    "math": 16,
+    "short": 64
+  }
+}

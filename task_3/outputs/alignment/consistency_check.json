@@ -1,0 +1,134 @@
+{
+  "pit_ks": {
+    "exact_spec_original_gamma4": {
+      "n_tokens": 11461,
+      "ks_stat": 0.007844737807386148,
+      "p_value": 0.47850897869857223,
+      "mean_pit": 0.5001527018786525,
+      "mean_target_nll": 0.36735330345683176,
+      "uniform_not_rejected_at_0.01": true
+    },
+    "original_draft": {
+      "n_tokens": 13633,
+      "ks_stat": 0.04825345250766766,
+      "p_value": 5.030134680765414e-28,
+      "mean_pit": 0.5262471902817017,
+      "mean_target_nll": 1.7607349458820665,
+      "uniform_not_rejected_at_0.01": false
+    },
+    "own_off_6304": {
+      "n_tokens": 11385,
+      "ks_stat": 0.01962109900222414,
+      "p_value": 0.0003076093317809624,
+      "mean_pit": 0.4963555402642747,
+      "mean_target_nll": 0.9354979124943645,
+      "uniform_not_rejected_at_0.01": false
+    },
+    "own_off_6305": {
+      "n_tokens": 11241,
+      "ks_stat": 0.019844586235615136,
+      "p_value": 0.0002818130906890539,
+      "mean_pit": 0.5037192819208567,
+      "mean_target_nll": 0.9107295539001808,
+      "uniform_not_rejected_at_0.01": false
+    },
+    "own_on_6304": {
+      "n_tokens": 11716,
+      "ks_stat": 0.02832137783381994,
+      "p_value": 1.345990125219575e-08,
+      "mean_pit": 0.5013146888692448,
+      "mean_target_nll": 1.3180324700753188,
+      "uniform_not_rejected_at_0.01": false
+    },
+    "own_on_6305": {
+      "n_tokens": 11668,
+      "ks_stat": 0.02437987267705405,
+      "p_value": 1.8597157953623052e-06,
+      "mean_pit": 0.4941192811876092,
+      "mean_target_nll": 0.9867020720663872,
+      "uniform_not_rejected_at_0.01": false
+    },
+    "pure_original_draft": {
+      "n_tokens": 12547,
+      "ks_stat": 0.011913256178298803,
+      "p_value": 0.05634004692025052,
+      "mean_pit": 0.4999387803442522,
+      "mean_target_nll": 0.7298493517627987,
+      "uniform_not_rejected_at_0.01": true
+    },
+    "pure_teacher": {
+      "n_tokens": 11142,
+      "ks_stat": 0.004234777299747083,
+      "p_value": 0.987852312424657,
+      "mean_pit": 0.4997233211835599,
+      "mean_target_nll": 0.3852736729158315,
+      "uniform_not_rejected_at_0.01": true
+    },
+    "teacher": {
+      "n_tokens": 12074,
+      "ks_stat": 0.04557890872874759,
+      "p_value": 3.1000119666075896e-22,
+      "mean_pit": 0.526169314338247,
+      "mean_target_nll": 1.016524945700583,
+      "uniform_not_rejected_at_0.01": false
+    }
+  },
+  "alignment_original_draft": {
+    "teacher": {
+      "fkl": 0.21569961671446253,
+      "rkl": 0.23990294827476655,
+      "tv": 0.13769451699926258,
+      "acc": 0.862305550746092,
+      "agree": 0.8677575107296137,
+      "n_tokens": 3728
+    },
+    "exact_spec_original_gamma4": {
+      "fkl": 0.18329178248852654,
+      "rkl": 0.21660762753785265,
+      "tv": 0.11689213601734422,
+      "acc": 0.8831079105832651,
+      "agree": 0.8869390103567318,
+      "n_tokens": 3476
+    },
+    "pure_teacher": {
+      "fkl": 0.17605736893509297,
+      "rkl": 0.20700517976602398,
+      "tv": 0.11647008910076553,
+      "acc": 0.8835299589487501,
+      "agree": 0.8878665899942496,
+      "n_tokens": 3478
+    },
+    "spec_minus_teacher_bootstrap": {
+      "fkl": {
+        "spec_minus_teacher": -0.03240783422593596,
+        "lo": -0.07102148232950391,
+        "hi": 0.005608711973282006,
+        "zero_in_ci": true
+      },
+      "rkl": {
+        "spec_minus_teacher": -0.02329532073691387,
+        "lo": -0.06565236521838594,
+        "hi": 0.02121280939463396,
+        "zero_in_ci": true
+      },
+      "tv": {
+        "spec_minus_teacher": -0.02080238098191836,
+        "lo": -0.03947662767438659,
+        "hi": -0.0021473820982202416,
+        "zero_in_ci": false
+      },
+      "acc": {
+        "spec_minus_teacher": 0.020802359837173046,
+        "lo": 0.0016488849208192214,
+        "hi": 0.03962063583181093,
+        "zero_in_ci": false
+      },
+      "agree": {
+        "spec_minus_teacher": 0.019181499627118126,
+        "lo": -0.004953470885200301,
+        "hi": 0.043463130409201856,
+        "zero_in_ci": true
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pure_original_draft",
+  "kind": "single",
+  "producing_checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+  "gamma": null,
+  "target": "Qwen/Qwen2.5-0.5B-Instruct",
+  "draft": null,
+  "n_prompts": 120,
+  "n_records": 3665,
+  "output_tokens": 13118,
+  "accepted_over_examined": null,
+  "seconds": 377.4010688220005,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "repetition_penalty": 1.0,
+  "seed_rule": "6304 + 10007*prompt_index + crc32(bank_name) % 100003"
+}

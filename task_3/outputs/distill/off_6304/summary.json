@@ -1,0 +1,98 @@
+{
+  "method": "off",
+  "seed": 6304,
+  "quota": {
+    "math": 30000,
+    "short": 10000
+  },
+  "scored_tokens": {
+    "math": 30000,
+    "short": 10000
+  },
+  "n_presentations": 831,
+  "n_optimizer_updates": 135,
+  "skipped_or_overflowed_updates": 0,
+  "nonfinite_microbatches": 0,
+  "param_counts": {
+    "student_total_params_incl_adapter": 495114112,
+    "adapter_trainable_params": 1081344,
+    "teacher_params": 1543714304,
+    "frozen_student_backbone_params": 494032768
+  },
+  "cost_seconds": {
+    "teacher_response_generation": 109.0274522740001,
+    "teacher_scoring": 36.7122520179978,
+    "student_forward_backward": 123.26487966600143,
+    "optimizer_update": 1.15032850000307
+  },
+  "total_wall_seconds_training_loop": 161.99699470400037,
+  "total_cost_seconds_incl_offline_prep": 271.02444697800047,
+  "peak_gpu_gb": 5.2179274559021,
+  "mean_response_len": {
+    "math": 184.06748466257667,
+    "short": 14.983532934131736
+  },
+  "n_truncated_at_quota": 2,
+  "terminations": {
+    "eos": 547,
+    "length": 284
+  },
+  "lr": 0.0003,
+  "pool_meta": {
+    "seed": 6304,
+    "teacher_generation_seconds": 109.0274522740001,
+    "tokens_generated": 43150,
+    "n_responses": 880,
+    "per_category_responses": {
+      "math": 176,
+      "short": 704
+    },
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "caps": {
+      "math": 192,
+      "short": 32
+    },
+    "batch_sizes": {
+      "math": 16,
+      "short": 64
+    }
+  },
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.1",
+    "cuda_available": true,
+    "torch_cuda": "13.0",
+    "device": "Tesla T4",
+    "model_dtype": "torch.float16",
+    "attention_backend": "sdpa",
+    "reference_seed": 6304,
+    "huggingface_hub": "0.36.2",
+    "peft": "0.17.1",
+    "hf_revisions": {
+      "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+      "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+      "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+    }
+  },
+  "first5_updates_kl": [
+    0.26860729561132546,
+    0.19436762462847115,
+    0.09906431317615967,
+    0.17485810339164276,
+    0.09226716217700015
+  ],
+  "last5_updates_kl": [
+    0.12149718630193883,
+    0.14676976501707786,
+    0.1300196535885334,
+    0.13588516419746455,
+    0.14869061997343647
+  ]
+}

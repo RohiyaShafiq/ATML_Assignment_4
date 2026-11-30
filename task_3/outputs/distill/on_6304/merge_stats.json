@@ -1,0 +1,15 @@
+{
+  "max_abs_logit_err": 0.28515625,
+  "mean_abs_logit_err": 0.007636194117367268,
+  "max_rel_logit_err": 158.2781982421875,
+  "mean_tv_between": 0.0035001952201128006,
+  "argmax_agreement": 0.9947916865348816,
+  "probe_shape": [
+    4,
+    48
+  ],
+  "merge_seconds": 2.4337185059994226,
+  "method": "on",
+  "seed": 6304,
+  "merged_checkpoint": "/kaggle/working/pa4_distill_spec/outputs/checkpoints/merged_on_6304"
+}
