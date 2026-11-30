@@ -1,0 +1,10 @@
+{
+ "python": "3.13.16",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.22.1",
+ "cuda": true,
+ "torch_cuda": "13.0",
+ "device": "Tesla T4",
+ "reference_seed": 6304,
+ "huggingface_hub": "1.33.0"
+}

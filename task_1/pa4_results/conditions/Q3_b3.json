@@ -1,0 +1,1298 @@
+{
+  "name": "Q3_b3",
+  "kind": "quant",
+  "metrics": {
+    "wikitext2": {
+      "N": 50000,
+      "mean_nll": 3.2321654030418396,
+      "ppl": 25.33445692764798
+    },
+    "c4_val": {
+      "N": 50000,
+      "mean_nll": 3.0504441999053955,
+      "ppl": 21.12472594001583
+    },
+    "hellaswag": {
+      "n": 2000,
+      "acc": 0.4365,
+      "acc_norm": 0.604
+    },
+    "hellaswag_diag512": {
+      "n": 512,
+      "acc": 0.40625,
+      "acc_norm": 0.54296875
+    },
+    "calibration_nll_128x512": 2.9080610517886285,
+    "development_nll_32x512": 2.8257552145045333
+  },
+  "hellaswag_examples_scored": 2000,
+  "apply_seconds": 41.36789417266846,
+  "storage": {
+    "dense_fp16_bytes": 3087428608,
+    "noneligible_params": 233518592,
+    "packed_eligible_bytes": 515633664,
+    "packed_total_bytes": 982670848,
+    "nominal_bits_per_eligible_weight": 3.1484375,
+    "compression_vs_fp16": 3.141874631046346,
+    "bit_histogram": {
+      "2": 19,
+      "3": 112,
+      "4": 62,
+      "8": 3
+    }
+  },
+  "benchmark": {
+    "unit": "milliseconds",
+    "reps": 5,
+    "warmup": 2,
+    "batch_size": 1,
+    "note": "dense FP16 execution; zeros/fake-quantised weights are not accelerated",
+    "resident_weight_bytes": 3096866304,
+    "prefill_512": {
+      "mean_ms": 95.95794940032647,
+      "std_ms": 1.5717727216939483,
+      "median_ms": 96.16271500090079,
+      "min_ms": 93.81506300087494,
+      "reps": 5,
+      "all_ms": [
+        94.52843299914093,
+        97.59460300119827,
+        97.68893299951742,
+        96.16271500090079,
+        93.81506300087494
+      ]
+    },
+    "prefill_2048": {
+      "mean_ms": 402.469944999757,
+      "std_ms": 1.6070551408585751,
+      "median_ms": 402.37753200017323,
+      "min_ms": 400.5864840000868,
+      "reps": 5,
+      "all_ms": [
+        403.7266479990649,
+        404.7685069999716,
+        400.5864840000868,
+        402.37753200017323,
+        400.8905539994885
+      ]
+    },
+    "decode_64tok_after_512": {
+      "mean_ms": 2048.764762200153,
+      "std_ms": 227.9018253710445,
+      "median_ms": 1997.2688269990613,
+      "min_ms": 1811.057652999807,
+      "reps": 5,
+      "all_ms": [
+        1811.057652999807,
+        1866.907704001278,
+        2116.189327000029,
+        2452.4003000005905,
+        1997.2688269990613
+      ],
+      "per_token_mean_ms": 32.011949409377394
+    },
+    "peak_allocated_bytes": 3240553984
+  },
+  "continuations": [
+    " -- The 2018 edition of the Global Food Security Index (GFSI) has been released today by the International Food Policy Research Institute (IFPRI). The GFSI is a global survey of 160 experts",
+    " was published in 2014. It is the first time that the coalition has been asked to assess its record on the NHS. The report is a comprehensive assessment of the coalition\u2019s record on the NHS. It is the first time",
+    " and 12.2 walks per 29.2 ABs. He was 2 for 12 with 10.2% of his 12.2 walks in 12.2 ABs.",
+    " walks up to the bar and grabs the bar. She walks up to the bar and grabs the bar. She walks up to the bar and grabs the bar. She walks up to the bar and grabs the bar. She walks up to the",
+    " are shown on the screen. One of the men is shown on the screen. The men are shown on the screen. The men are shown on the screen. The men are shown on the screen. The men are shown on the screen."
+  ],
+  "achieved": {
+    "eligible_weights": 1310195712,
+    "nonzeros": 861237239,
+    "zeros": 448958473,
+    "nonzero_fraction": 0.6573348020543667,
+    "achieved_sparsity": 0.3426651979456333
+  },
+  "info": {
+    "bits": {
+      "L00.q_proj": 3,
+      "L00.k_proj": 4,
+      "L00.v_proj": 8,
+      "L00.o_proj": 4,
+      "L00.gate_proj": 2,
+      "L00.up_proj": 3,
+      "L00.down_proj": 3,
+      "L01.q_proj": 2,
+      "L01.k_proj": 3,
+      "L01.v_proj": 3,
+      "L01.o_proj": 3,
+      "L01.gate_proj": 2,
+      "L01.up_proj": 3,
+      "L01.down_proj": 3,
+      "L02.q_proj": 2,
+      "L02.k_proj": 3,
+      "L02.v_proj": 4,
+      "L02.o_proj": 2,
+      "L02.gate_proj": 2,
+      "L02.up_proj": 3,
+      "L02.down_proj": 4,
+      "L03.q_proj": 3,
+      "L03.k_proj": 4,
+      "L03.v_proj": 4,
+      "L03.o_proj": 3,
+      "L03.gate_proj": 3,
+      "L03.up_proj": 3,
+      "L03.down_proj": 3,
+      "L04.q_proj": 2,
+      "L04.k_proj": 4,
+      "L04.v_proj": 3,
+      "L04.o_proj": 2,
+      "L04.gate_proj": 3,
+      "L04.up_proj": 2,
+      "L04.down_proj": 3,
+      "L05.q_proj": 3,
+      "L05.k_proj": 4,
+      "L05.v_proj": 3,
+      "L05.o_proj": 3,
+      "L05.gate_proj": 3,
+      "L05.up_proj": 3,
+      "L05.down_proj": 3,
+      "L06.q_proj": 3,
+      "L06.k_proj": 4,
+      "L06.v_proj": 4,
+      "L06.o_proj": 3,
+      "L06.gate_proj": 3,
+      "L06.up_proj": 3,
+      "L06.down_proj": 3,
+      "L07.q_proj": 2,
+      "L07.k_proj": 4,
+      "L07.v_proj": 4,
+      "L07.o_proj": 3,
+      "L07.gate_proj": 3,
+      "L07.up_proj": 3,
+      "L07.down_proj": 3,
+      "L08.q_proj": 3,
+      "L08.k_proj": 4,
+      "L08.v_proj": 4,
+      "L08.o_proj": 3,
+      "L08.gate_proj": 3,
+      "L08.up_proj": 3,
+      "L08.down_proj": 3,
+      "L09.q_proj": 4,
+      "L09.k_proj": 4,
+      "L09.v_proj": 4,
+      "L09.o_proj": 3,
+      "L09.gate_proj": 3,
+      "L09.up_proj": 3,
+      "L09.down_proj": 3,
+      "L10.q_proj": 2,
+      "L10.k_proj": 4,
+      "L10.v_proj": 4,
+      "L10.o_proj": 4,
+      "L10.gate_proj": 3,
+      "L10.up_proj": 3,
+      "L10.down_proj": 3,
+      "L11.q_proj": 3,
+      "L11.k_proj": 4,
+      "L11.v_proj": 4,
+      "L11.o_proj": 4,
+      "L11.gate_proj": 2,
+      "L11.up_proj": 3,
+      "L11.down_proj": 3,
+      "L12.q_proj": 3,
+      "L12.k_proj": 4,
+      "L12.v_proj": 4,
+      "L12.o_proj": 3,
+      "L12.gate_proj": 3,
+      "L12.up_proj": 3,
+      "L12.down_proj": 3,
+      "L13.q_proj": 2,
+      "L13.k_proj": 3,
+      "L13.v_proj": 3,
+      "L13.o_proj": 4,
+      "L13.gate_proj": 3,
+      "L13.up_proj": 3,
+      "L13.down_proj": 3,
+      "L14.q_proj": 3,
+      "L14.k_proj": 4,
+      "L14.v_proj": 4,
+      "L14.o_proj": 4,
+      "L14.gate_proj": 2,
+      "L14.up_proj": 2,
+      "L14.down_proj": 3,
+      "L15.q_proj": 2,
+      "L15.k_proj": 4,
+      "L15.v_proj": 3,
+      "L15.o_proj": 4,
+      "L15.gate_proj": 2,
+      "L15.up_proj": 3,
+      "L15.down_proj": 3,
+      "L16.q_proj": 4,
+      "L16.k_proj": 4,
+      "L16.v_proj": 4,
+      "L16.o_proj": 3,
+      "L16.gate_proj": 3,
+      "L16.up_proj": 3,
+      "L16.down_proj": 3,
+      "L17.q_proj": 3,
+      "L17.k_proj": 4,
+      "L17.v_proj": 4,
+      "L17.o_proj": 3,
+      "L17.gate_proj": 3,
+      "L17.up_proj": 3,
+      "L17.down_proj": 3,
+      "L18.q_proj": 3,
+      "L18.k_proj": 4,
+      "L18.v_proj": 4,
+      "L18.o_proj": 3,
+      "L18.gate_proj": 3,
+      "L18.up_proj": 3,
+      "L18.down_proj": 3,
+      "L19.q_proj": 3,
+      "L19.k_proj": 4,
+      "L19.v_proj": 4,
+      "L19.o_proj": 3,
+      "L19.gate_proj": 3,
+      "L19.up_proj": 4,
+      "L19.down_proj": 3,
+      "L20.q_proj": 3,
+      "L20.k_proj": 4,
+      "L20.v_proj": 8,
+      "L20.o_proj": 4,
+      "L20.gate_proj": 3,
+      "L20.up_proj": 3,
+      "L20.down_proj": 3,
+      "L21.q_proj": 3,
+      "L21.k_proj": 3,
+      "L21.v_proj": 4,
+      "L21.o_proj": 3,
+      "L21.gate_proj": 2,
+      "L21.up_proj": 3,
+      "L21.down_proj": 3,
+      "L22.q_proj": 3,
+      "L22.k_proj": 4,
+      "L22.v_proj": 4,
+      "L22.o_proj": 4,
+      "L22.gate_proj": 3,
+      "L22.up_proj": 4,
+      "L22.down_proj": 3,
+      "L23.q_proj": 2,
+      "L23.k_proj": 4,
+      "L23.v_proj": 4,
+      "L23.o_proj": 3,
+      "L23.gate_proj": 3,
+      "L23.up_proj": 3,
+      "L23.down_proj": 3,
+      "L24.q_proj": 3,
+      "L24.k_proj": 4,
+      "L24.v_proj": 4,
+      "L24.o_proj": 3,
+      "L24.gate_proj": 3,
+      "L24.up_proj": 3,
+      "L24.down_proj": 3,
+      "L25.q_proj": 4,
+      "L25.k_proj": 4,
+      "L25.v_proj": 4,
+      "L25.o_proj": 3,
+      "L25.gate_proj": 3,
+      "L25.up_proj": 3,
+      "L25.down_proj": 3,
+      "L26.q_proj": 3,
+      "L26.k_proj": 4,
+      "L26.v_proj": 4,
+      "L26.o_proj": 3,
+      "L26.gate_proj": 3,
+      "L26.up_proj": 3,
+      "L26.down_proj": 4,
+      "L27.q_proj": 3,
+      "L27.k_proj": 8,
+      "L27.v_proj": 3,
+      "L27.o_proj": 4,
+      "L27.gate_proj": 4,
+      "L27.up_proj": 4,
+      "L27.down_proj": 4
+    },
+    "awq": true,
+    "per_projection": {
+      "L00.q_proj": {
+        "bits": 3,
+        "rel_err": 0.002545478177734105,
+        "alpha": 0.15
+      },
+      "L00.k_proj": {
+        "bits": 4,
+        "rel_err": 0.010084744324389758,
+        "alpha": 0.15
+      },
+      "L00.v_proj": {
+        "bits": 8,
+        "rel_err": 4.46871315303354e-05,
+        "alpha": 0.15
+      },
+      "L00.o_proj": {
+        "bits": 4,
+        "rel_err": 0.005864242057639089,
+        "alpha": 0.4
+      },
+      "L00.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.07377676205166142,
+        "alpha": 0.3
+      },
+      "L00.up_proj": {
+        "bits": 3,
+        "rel_err": 0.031082469097848456,
+        "alpha": 0.3
+      },
+      "L00.down_proj": {
+        "bits": 3,
+        "rel_err": 0.03216925167139576,
+        "alpha": 0.45
+      },
+      "L01.q_proj": {
+        "bits": 2,
+        "rel_err": 0.0852986543750794,
+        "alpha": 0.3
+      },
+      "L01.k_proj": {
+        "bits": 3,
+        "rel_err": 0.014324645345381654,
+        "alpha": 0.3
+      },
+      "L01.v_proj": {
+        "bits": 3,
+        "rel_err": 0.027245618409343322,
+        "alpha": 0.3
+      },
+      "L01.o_proj": {
+        "bits": 3,
+        "rel_err": 0.02200339989989728,
+        "alpha": 0.5
+      },
+      "L01.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.0163410258489424,
+        "alpha": 0.35
+      },
+      "L01.up_proj": {
+        "bits": 3,
+        "rel_err": 0.01480255319611798,
+        "alpha": 0.35
+      },
+      "L01.down_proj": {
+        "bits": 3,
+        "rel_err": 0.0004375725181180006,
+        "alpha": 0.85
+      },
+      "L02.q_proj": {
+        "bits": 2,
+        "rel_err": 0.11330380272649551,
+        "alpha": 0.35
+      },
+      "L02.k_proj": {
+        "bits": 3,
+        "rel_err": 0.018111742984558966,
+        "alpha": 0.35
+      },
+      "L02.v_proj": {
+        "bits": 4,
+        "rel_err": 0.007322770170693419,
+        "alpha": 0.35
+      },
+      "L02.o_proj": {
+        "bits": 2,
+        "rel_err": 0.21051498290655749,
+        "alpha": 0.3
+      },
+      "L02.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.02048144719872349,
+        "alpha": 0.35
+      },
+      "L02.up_proj": {
+        "bits": 3,
+        "rel_err": 0.042005508864166693,
+        "alpha": 0.35
+      },
+      "L02.down_proj": {
+        "bits": 4,
+        "rel_err": 0.0001752771402084267,
+        "alpha": 0.85
+      },
+      "L03.q_proj": {
+        "bits": 3,
+        "rel_err": 0.017095616765045705,
+        "alpha": 0.35
+      },
+      "L03.k_proj": {
+        "bits": 4,
+        "rel_err": 0.003169024471527259,
+        "alpha": 0.35
+      },
+      "L03.v_proj": {
+        "bits": 4,
+        "rel_err": 0.00856656722615512,
+        "alpha": 0.35
+      },
+      "L03.o_proj": {
+        "bits": 3,
+        "rel_err": 0.03755739964409755,
+        "alpha": 0.3
+      },
+      "L03.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.0046201709695047185,
+        "alpha": 0.3
+      },
+      "L03.up_proj": {
+        "bits": 3,
+        "rel_err": 0.051794550615661135,
+        "alpha": 0.3
+      },
+      "L03.down_proj": {
+        "bits": 3,
+        "rel_err": 0.03780858346449832,
+        "alpha": 0.4
+      },
+      "L04.q_proj": {
+        "bits": 2,
+        "rel_err": 0.11239003619907735,
+        "alpha": 0.4
+      },
+      "L04.k_proj": {
+        "bits": 4,
+        "rel_err": 0.004490155468553857,
+        "alpha": 0.4
+      },
+      "L04.v_proj": {
+        "bits": 3,
+        "rel_err": 0.03981041456756567,
+        "alpha": 0.4
+      },
+      "L04.o_proj": {
+        "bits": 2,
+        "rel_err": 0.22187123561014574,
+        "alpha": 0.35
+      },
+      "L04.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.006713178189259134,
+        "alpha": 0.3
+      },
+      "L04.up_proj": {
+        "bits": 2,
+        "rel_err": 0.2547725097538965,
+        "alpha": 0.3
+      },
+      "L04.down_proj": {
+        "bits": 3,
+        "rel_err": 0.044570286086959295,
+        "alpha": 0.4
+      },
+      "L05.q_proj": {
+        "bits": 3,
+        "rel_err": 0.020461837426583866,
+        "alpha": 0.35
+      },
+      "L05.k_proj": {
+        "bits": 4,
+        "rel_err": 0.005057366543733614,
+        "alpha": 0.35
+      },
+      "L05.v_proj": {
+        "bits": 3,
+        "rel_err": 0.04366392567385481,
+        "alpha": 0.35
+      },
+      "L05.o_proj": {
+        "bits": 3,
+        "rel_err": 0.055522067401492445,
+        "alpha": 0.35
+      },
+      "L05.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.004837968770520331,
+        "alpha": 0.3
+      },
+      "L05.up_proj": {
+        "bits": 3,
+        "rel_err": 0.050767678879072145,
+        "alpha": 0.3
+      },
+      "L05.down_proj": {
+        "bits": 3,
+        "rel_err": 0.03935872886597641,
+        "alpha": 0.3
+      },
+      "L06.q_proj": {
+        "bits": 3,
+        "rel_err": 0.017343537960964325,
+        "alpha": 0.3
+      },
+      "L06.k_proj": {
+        "bits": 4,
+        "rel_err": 0.004699981725712553,
+        "alpha": 0.3
+      },
+      "L06.v_proj": {
+        "bits": 4,
+        "rel_err": 0.010606488990124879,
+        "alpha": 0.3
+      },
+      "L06.o_proj": {
+        "bits": 3,
+        "rel_err": 0.037991553117677976,
+        "alpha": 0.35
+      },
+      "L06.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.014166997031281237,
+        "alpha": 0.3
+      },
+      "L06.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04887603284670069,
+        "alpha": 0.3
+      },
+      "L06.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04463788077537113,
+        "alpha": 0.2
+      },
+      "L07.q_proj": {
+        "bits": 2,
+        "rel_err": 0.09193509211796033,
+        "alpha": 0.35
+      },
+      "L07.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0031307718208919374,
+        "alpha": 0.35
+      },
+      "L07.v_proj": {
+        "bits": 4,
+        "rel_err": 0.0075345929224596665,
+        "alpha": 0.35
+      },
+      "L07.o_proj": {
+        "bits": 3,
+        "rel_err": 0.046664837263580505,
+        "alpha": 0.3
+      },
+      "L07.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.01656792762322508,
+        "alpha": 0.35
+      },
+      "L07.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04740577361151713,
+        "alpha": 0.35
+      },
+      "L07.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04470722896548267,
+        "alpha": 0.25
+      },
+      "L08.q_proj": {
+        "bits": 3,
+        "rel_err": 0.025669968392597272,
+        "alpha": 0.35
+      },
+      "L08.k_proj": {
+        "bits": 4,
+        "rel_err": 0.003820608879539655,
+        "alpha": 0.35
+      },
+      "L08.v_proj": {
+        "bits": 4,
+        "rel_err": 0.007350109905602057,
+        "alpha": 0.35
+      },
+      "L08.o_proj": {
+        "bits": 3,
+        "rel_err": 0.04883750975897071,
+        "alpha": 0.35
+      },
+      "L08.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.01509742041928596,
+        "alpha": 0.35
+      },
+      "L08.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04701130942268285,
+        "alpha": 0.35
+      },
+      "L08.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04279407709926177,
+        "alpha": 0.05
+      },
+      "L09.q_proj": {
+        "bits": 4,
+        "rel_err": 0.005558970346629482,
+        "alpha": 0.4
+      },
+      "L09.k_proj": {
+        "bits": 4,
+        "rel_err": 0.003759457477300903,
+        "alpha": 0.4
+      },
+      "L09.v_proj": {
+        "bits": 4,
+        "rel_err": 0.006331848467224804,
+        "alpha": 0.4
+      },
+      "L09.o_proj": {
+        "bits": 3,
+        "rel_err": 0.048868961289772105,
+        "alpha": 0.3
+      },
+      "L09.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.016962710135927338,
+        "alpha": 0.35
+      },
+      "L09.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04541110072522582,
+        "alpha": 0.35
+      },
+      "L09.down_proj": {
+        "bits": 3,
+        "rel_err": 0.043402510952626996,
+        "alpha": 0.2
+      },
+      "L10.q_proj": {
+        "bits": 2,
+        "rel_err": 0.13210211926909032,
+        "alpha": 0.35
+      },
+      "L10.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0035161938435298357,
+        "alpha": 0.35
+      },
+      "L10.v_proj": {
+        "bits": 4,
+        "rel_err": 0.007937676077282007,
+        "alpha": 0.35
+      },
+      "L10.o_proj": {
+        "bits": 4,
+        "rel_err": 0.014062498799962212,
+        "alpha": 0.35
+      },
+      "L10.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.015610118248629483,
+        "alpha": 0.35
+      },
+      "L10.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04389874130668086,
+        "alpha": 0.35
+      },
+      "L10.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04438939536086054,
+        "alpha": 0.1
+      },
+      "L11.q_proj": {
+        "bits": 3,
+        "rel_err": 0.023621801163965627,
+        "alpha": 0.4
+      },
+      "L11.k_proj": {
+        "bits": 4,
+        "rel_err": 0.003152330226775368,
+        "alpha": 0.4
+      },
+      "L11.v_proj": {
+        "bits": 4,
+        "rel_err": 0.006948969889054664,
+        "alpha": 0.4
+      },
+      "L11.o_proj": {
+        "bits": 4,
+        "rel_err": 0.010903017866660538,
+        "alpha": 0.3
+      },
+      "L11.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.06226497637902823,
+        "alpha": 0.3
+      },
+      "L11.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04282453912753344,
+        "alpha": 0.3
+      },
+      "L11.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04339969981791687,
+        "alpha": 0.2
+      },
+      "L12.q_proj": {
+        "bits": 3,
+        "rel_err": 0.02872913166247894,
+        "alpha": 0.4
+      },
+      "L12.k_proj": {
+        "bits": 4,
+        "rel_err": 0.004768732773207805,
+        "alpha": 0.4
+      },
+      "L12.v_proj": {
+        "bits": 4,
+        "rel_err": 0.006014544690450259,
+        "alpha": 0.4
+      },
+      "L12.o_proj": {
+        "bits": 3,
+        "rel_err": 0.05544957015794111,
+        "alpha": 0.35
+      },
+      "L12.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.014963805943563765,
+        "alpha": 0.35
+      },
+      "L12.up_proj": {
+        "bits": 3,
+        "rel_err": 0.042869942346985934,
+        "alpha": 0.35
+      },
+      "L12.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04625713225948527,
+        "alpha": 0.25
+      },
+      "L13.q_proj": {
+        "bits": 2,
+        "rel_err": 0.12915891359009474,
+        "alpha": 0.4
+      },
+      "L13.k_proj": {
+        "bits": 3,
+        "rel_err": 0.014675984173475515,
+        "alpha": 0.4
+      },
+      "L13.v_proj": {
+        "bits": 3,
+        "rel_err": 0.027925640407836214,
+        "alpha": 0.4
+      },
+      "L13.o_proj": {
+        "bits": 4,
+        "rel_err": 0.00869612927444508,
+        "alpha": 0.35
+      },
+      "L13.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.01644703189628808,
+        "alpha": 0.35
+      },
+      "L13.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04254662123911924,
+        "alpha": 0.35
+      },
+      "L13.down_proj": {
+        "bits": 3,
+        "rel_err": 0.045999081939027,
+        "alpha": 0.2
+      },
+      "L14.q_proj": {
+        "bits": 3,
+        "rel_err": 0.031008637232386442,
+        "alpha": 0.4
+      },
+      "L14.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0036432590493164665,
+        "alpha": 0.4
+      },
+      "L14.v_proj": {
+        "bits": 4,
+        "rel_err": 0.007457824640680481,
+        "alpha": 0.4
+      },
+      "L14.o_proj": {
+        "bits": 4,
+        "rel_err": 0.01383506030440624,
+        "alpha": 0.35
+      },
+      "L14.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.08801262807722751,
+        "alpha": 0.35
+      },
+      "L14.up_proj": {
+        "bits": 2,
+        "rel_err": 0.23817925871015405,
+        "alpha": 0.35
+      },
+      "L14.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04465164241296108,
+        "alpha": 0.0
+      },
+      "L15.q_proj": {
+        "bits": 2,
+        "rel_err": 0.029946101181410993,
+        "alpha": 0.35
+      },
+      "L15.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0033010903727403247,
+        "alpha": 0.35
+      },
+      "L15.v_proj": {
+        "bits": 3,
+        "rel_err": 0.037974180188640405,
+        "alpha": 0.35
+      },
+      "L15.o_proj": {
+        "bits": 4,
+        "rel_err": 0.01593820137194119,
+        "alpha": 0.3
+      },
+      "L15.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.0800629113652371,
+        "alpha": 0.35
+      },
+      "L15.up_proj": {
+        "bits": 3,
+        "rel_err": 0.041697563889967156,
+        "alpha": 0.35
+      },
+      "L15.down_proj": {
+        "bits": 3,
+        "rel_err": 0.0449842167735752,
+        "alpha": 0.3
+      },
+      "L16.q_proj": {
+        "bits": 4,
+        "rel_err": 0.0066278733044846366,
+        "alpha": 0.4
+      },
+      "L16.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0042904310945595546,
+        "alpha": 0.4
+      },
+      "L16.v_proj": {
+        "bits": 4,
+        "rel_err": 0.008063427716728846,
+        "alpha": 0.4
+      },
+      "L16.o_proj": {
+        "bits": 3,
+        "rel_err": 0.06686575781810314,
+        "alpha": 0.35
+      },
+      "L16.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.016735078839382245,
+        "alpha": 0.35
+      },
+      "L16.up_proj": {
+        "bits": 3,
+        "rel_err": 0.043810475167754055,
+        "alpha": 0.35
+      },
+      "L16.down_proj": {
+        "bits": 3,
+        "rel_err": 0.047953375401304295,
+        "alpha": 0.25
+      },
+      "L17.q_proj": {
+        "bits": 3,
+        "rel_err": 0.03023183913150709,
+        "alpha": 0.4
+      },
+      "L17.k_proj": {
+        "bits": 4,
+        "rel_err": 0.004268066692701632,
+        "alpha": 0.4
+      },
+      "L17.v_proj": {
+        "bits": 4,
+        "rel_err": 0.008097423242027989,
+        "alpha": 0.4
+      },
+      "L17.o_proj": {
+        "bits": 3,
+        "rel_err": 0.04715421220537877,
+        "alpha": 0.35
+      },
+      "L17.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.015954600176403225,
+        "alpha": 0.35
+      },
+      "L17.up_proj": {
+        "bits": 3,
+        "rel_err": 0.04168155398366457,
+        "alpha": 0.35
+      },
+      "L17.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04630272497354637,
+        "alpha": 0.3
+      },
+      "L18.q_proj": {
+        "bits": 3,
+        "rel_err": 0.028133327352912085,
+        "alpha": 0.4
+      },
+      "L18.k_proj": {
+        "bits": 4,
+        "rel_err": 0.004113563141915946,
+        "alpha": 0.4
+      },
+      "L18.v_proj": {
+        "bits": 4,
+        "rel_err": 0.0067601129640355515,
+        "alpha": 0.4
+      },
+      "L18.o_proj": {
+        "bits": 3,
+        "rel_err": 0.05948781151110157,
+        "alpha": 0.35
+      },
+      "L18.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.01715120048763189,
+        "alpha": 0.35
+      },
+      "L18.up_proj": {
+        "bits": 3,
+        "rel_err": 0.0398997401025159,
+        "alpha": 0.35
+      },
+      "L18.down_proj": {
+        "bits": 3,
+        "rel_err": 0.047170617806095105,
+        "alpha": 0.35
+      },
+      "L19.q_proj": {
+        "bits": 3,
+        "rel_err": 0.030571292939893267,
+        "alpha": 0.4
+      },
+      "L19.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0041992485083077674,
+        "alpha": 0.4
+      },
+      "L19.v_proj": {
+        "bits": 4,
+        "rel_err": 0.011131027497154644,
+        "alpha": 0.4
+      },
+      "L19.o_proj": {
+        "bits": 3,
+        "rel_err": 0.0647254358351798,
+        "alpha": 0.35
+      },
+      "L19.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.015334731085018647,
+        "alpha": 0.3
+      },
+      "L19.up_proj": {
+        "bits": 4,
+        "rel_err": 0.00889768821243968,
+        "alpha": 0.3
+      },
+      "L19.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04649709933004352,
+        "alpha": 0.3
+      },
+      "L20.q_proj": {
+        "bits": 3,
+        "rel_err": 0.03762066411082769,
+        "alpha": 0.45
+      },
+      "L20.k_proj": {
+        "bits": 4,
+        "rel_err": 0.005720779719671802,
+        "alpha": 0.45
+      },
+      "L20.v_proj": {
+        "bits": 8,
+        "rel_err": 4.767456593191916e-05,
+        "alpha": 0.45
+      },
+      "L20.o_proj": {
+        "bits": 4,
+        "rel_err": 0.012311286423216926,
+        "alpha": 0.35
+      },
+      "L20.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.01740490330714208,
+        "alpha": 0.35
+      },
+      "L20.up_proj": {
+        "bits": 3,
+        "rel_err": 0.03944031036178208,
+        "alpha": 0.35
+      },
+      "L20.down_proj": {
+        "bits": 3,
+        "rel_err": 0.04590384353307572,
+        "alpha": 0.35
+      },
+      "L21.q_proj": {
+        "bits": 3,
+        "rel_err": 0.036735493444383045,
+        "alpha": 0.4
+      },
+      "L21.k_proj": {
+        "bits": 3,
+        "rel_err": 0.02423643241215456,
+        "alpha": 0.4
+      },
+      "L21.v_proj": {
+        "bits": 4,
+        "rel_err": 0.013798340539899836,
+        "alpha": 0.4
+      },
+      "L21.o_proj": {
+        "bits": 3,
+        "rel_err": 0.024720889621626125,
+        "alpha": 0.5
+      },
+      "L21.gate_proj": {
+        "bits": 2,
+        "rel_err": 0.07809771230230686,
+        "alpha": 0.35
+      },
+      "L21.up_proj": {
+        "bits": 3,
+        "rel_err": 0.037020453609425893,
+        "alpha": 0.35
+      },
+      "L21.down_proj": {
+        "bits": 3,
+        "rel_err": 0.042792174774518736,
+        "alpha": 0.35
+      },
+      "L22.q_proj": {
+        "bits": 3,
+        "rel_err": 0.037271058223934984,
+        "alpha": 0.4
+      },
+      "L22.k_proj": {
+        "bits": 4,
+        "rel_err": 0.005937114948803024,
+        "alpha": 0.4
+      },
+      "L22.v_proj": {
+        "bits": 4,
+        "rel_err": 0.015668952636635633,
+        "alpha": 0.4
+      },
+      "L22.o_proj": {
+        "bits": 4,
+        "rel_err": 0.01010704789545622,
+        "alpha": 0.4
+      },
+      "L22.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.01438152652941628,
+        "alpha": 0.35
+      },
+      "L22.up_proj": {
+        "bits": 4,
+        "rel_err": 0.008032150092000877,
+        "alpha": 0.35
+      },
+      "L22.down_proj": {
+        "bits": 3,
+        "rel_err": 0.03937697605300557,
+        "alpha": 0.35
+      },
+      "L23.q_proj": {
+        "bits": 2,
+        "rel_err": 0.18127313081420465,
+        "alpha": 0.45
+      },
+      "L23.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0060914052507549925,
+        "alpha": 0.45
+      },
+      "L23.v_proj": {
+        "bits": 4,
+        "rel_err": 0.016159606893148812,
+        "alpha": 0.45
+      },
+      "L23.o_proj": {
+        "bits": 3,
+        "rel_err": 0.019121830175385594,
+        "alpha": 0.5
+      },
+      "L23.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.014049646627174122,
+        "alpha": 0.35
+      },
+      "L23.up_proj": {
+        "bits": 3,
+        "rel_err": 0.03863698915244971,
+        "alpha": 0.35
+      },
+      "L23.down_proj": {
+        "bits": 3,
+        "rel_err": 0.0369929443951385,
+        "alpha": 0.3
+      },
+      "L24.q_proj": {
+        "bits": 3,
+        "rel_err": 0.041202918441467215,
+        "alpha": 0.4
+      },
+      "L24.k_proj": {
+        "bits": 4,
+        "rel_err": 0.006109041892634058,
+        "alpha": 0.4
+      },
+      "L24.v_proj": {
+        "bits": 4,
+        "rel_err": 0.016624963114777007,
+        "alpha": 0.4
+      },
+      "L24.o_proj": {
+        "bits": 3,
+        "rel_err": 0.02776547773129582,
+        "alpha": 0.5
+      },
+      "L24.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.015640845881445327,
+        "alpha": 0.35
+      },
+      "L24.up_proj": {
+        "bits": 3,
+        "rel_err": 0.037099323472038225,
+        "alpha": 0.35
+      },
+      "L24.down_proj": {
+        "bits": 3,
+        "rel_err": 0.03409868733765015,
+        "alpha": 0.35
+      },
+      "L25.q_proj": {
+        "bits": 4,
+        "rel_err": 0.01028559287652378,
+        "alpha": 0.35
+      },
+      "L25.k_proj": {
+        "bits": 4,
+        "rel_err": 0.0065277510864622575,
+        "alpha": 0.35
+      },
+      "L25.v_proj": {
+        "bits": 4,
+        "rel_err": 0.011384331862798396,
+        "alpha": 0.35
+      },
+      "L25.o_proj": {
+        "bits": 3,
+        "rel_err": 0.01904138046534654,
+        "alpha": 0.55
+      },
+      "L25.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.019458674231540105,
+        "alpha": 0.35
+      },
+      "L25.up_proj": {
+        "bits": 3,
+        "rel_err": 0.03670869480004551,
+        "alpha": 0.35
+      },
+      "L25.down_proj": {
+        "bits": 3,
+        "rel_err": 0.03624214390606052,
+        "alpha": 0.35
+      },
+      "L26.q_proj": {
+        "bits": 3,
+        "rel_err": 0.039279904502974,
+        "alpha": 0.35
+      },
+      "L26.k_proj": {
+        "bits": 4,
+        "rel_err": 0.00665493406399978,
+        "alpha": 0.35
+      },
+      "L26.v_proj": {
+        "bits": 4,
+        "rel_err": 0.010149642858899674,
+        "alpha": 0.35
+      },
+      "L26.o_proj": {
+        "bits": 3,
+        "rel_err": 0.013255983053055429,
+        "alpha": 0.5
+      },
+      "L26.gate_proj": {
+        "bits": 3,
+        "rel_err": 0.021349882861502727,
+        "alpha": 0.35
+      },
+      "L26.up_proj": {
+        "bits": 3,
+        "rel_err": 0.032894067154822515,
+        "alpha": 0.35
+      },
+      "L26.down_proj": {
+        "bits": 4,
+        "rel_err": 0.0003758598358805232,
+        "alpha": 0.55
+      },
+      "L27.q_proj": {
+        "bits": 3,
+        "rel_err": 0.038884405808058485,
+        "alpha": 0.3
+      },
+      "L27.k_proj": {
+        "bits": 8,
+        "rel_err": 2.3284423085551703e-05,
+        "alpha": 0.3
+      },
+      "L27.v_proj": {
+        "bits": 3,
+        "rel_err": 0.04421699290217643,
+        "alpha": 0.3
+      },
+      "L27.o_proj": {
+        "bits": 4,
+        "rel_err": 0.004241568131014537,
+        "alpha": 0.45
+      },
+      "L27.gate_proj": {
+        "bits": 4,
+        "rel_err": 0.002439535938668668,
+        "alpha": 0.35
+      },
+      "L27.up_proj": {
+        "bits": 4,
+        "rel_err": 0.004620155598958922,
+        "alpha": 0.35
+      },
+      "L27.down_proj": {
+        "bits": 4,
+        "rel_err": 0.0011698369387768146,
+        "alpha": 0.4
+      }
+    },
+    "local_error_mean": 0.032645995255839284,
+    "local_error_median": 0.020915665030113106,
+    "chosen_design": "probe",
+    "budget_eligible_bytes": 515633664,
+    "used_eligible_bytes": 515633664
+  }
+}

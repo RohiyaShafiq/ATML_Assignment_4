@@ -1,0 +1,20 @@
+{
+  "written_before_any_Q3_test_evaluation": "2026-11-25 14:56:05",
+  "unit": "individual projection (196 units)",
+  "allowed_bits": [
+    2,
+    3,
+    4,
+    8
+  ],
+  "designs": [
+    "probe",
+    "local"
+  ],
+  "budgets_eligible_bytes_(Q2 uniform)": {
+    "4": 680687616,
+    "3": 515633664
+  },
+  "criterion": "lowest mean NLL on the 32x512-token C4 DEVELOPMENT manifest; test splits never consulted",
+  "quantizer": "identical to Q2 (AWQ-style scale search + group-128 asymmetric RTN); only bits change"
+}

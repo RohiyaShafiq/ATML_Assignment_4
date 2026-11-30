@@ -1,0 +1,7 @@
+torch>=2.1
+transformers>=4.57
+numpy
+pandas
+matplotlib
+accelerate
+pytest

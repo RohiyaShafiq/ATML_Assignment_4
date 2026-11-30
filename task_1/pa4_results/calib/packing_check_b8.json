@@ -1,0 +1,17 @@
+{
+  "L00.q_proj": {
+    "bytes_actual": 2414592,
+    "bytes_formula": 2414592,
+    "max_abs_dequant_diff": 0.000396728515625
+  },
+  "L13.up_proj": {
+    "bytes_actual": 14085120,
+    "bytes_formula": 14085120,
+    "max_abs_dequant_diff": 0.000110626220703125
+  },
+  "L27.down_proj": {
+    "bytes_actual": 14085120,
+    "bytes_formula": 14085120,
+    "max_abs_dequant_diff": 0.0001964569091796875
+  }
+}

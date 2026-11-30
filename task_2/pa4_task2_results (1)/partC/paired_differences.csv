@@ -1,0 +1,11 @@
+A,B,mean_diff_A_minus_B,ci_lo,ci_hi,ci_excludes_0,n
+evict_sink_recent,full_fp16,-0.6666666666666666,-0.7333333333333333,-0.5944444444444444,True,180
+evict_question_aware,full_fp16,0.0,0.0,0.0,False,180
+int4_token,full_fp16,-1.0,-1.0,-1.0,True,180
+int4_k_channel,full_fp16,0.0,0.0,0.0,False,180
+hybrid_fp16_int2,full_fp16,-1.0,-1.0,-1.0,True,180
+evict_question_aware,evict_sink_recent,0.6666666666666666,0.5944444444444444,0.7333333333333333,True,180
+int4_k_channel,int4_token,1.0,1.0,1.0,True,180
+hybrid_fp16_int2,int4_token,0.0,0.0,0.0,False,180
+hybrid_fp16_int2,evict_question_aware,-1.0,-1.0,-1.0,True,180
+hybrid_fp16_int2,int4_k_channel,-1.0,-1.0,-1.0,True,180

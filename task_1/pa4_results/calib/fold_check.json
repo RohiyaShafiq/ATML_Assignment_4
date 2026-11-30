@@ -1,0 +1,7 @@
+{
+  "fp32_block_output_rel_diff_after_folding_random_scales": {
+    "block0": 5.874710495845648e-07,
+    "block13": 6.409271691154572e-07,
+    "block27": 1.1975770348726655e-06
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "baseline",
+  "kind": "dense",
+  "metrics": {
+    "wikitext2": {
+      "N": 50000,
+      "mean_nll": 2.7793545114135743,
+      "ppl": 16.108619661298317
+    },
+    "c4_val": {
+      "N": 50000,
+      "mean_nll": 2.7055077960968017,
+      "ppl": 14.96191236253492
+    },
+    "hellaswag": {
+      "n": 2000,
+      "acc": 0.5045,
+      "acc_norm": 0.694
+    },
+    "hellaswag_diag512": {
+      "n": 512,
+      "acc": 0.46484375,
+      "acc_norm": 0.58203125
+    },
+    "calibration_nll_128x512": 2.6160566036948487,
+    "development_nll_32x512": 2.5267618518986112
+  },
+  "hellaswag_examples_scored": 2000,
+  "apply_seconds": 6.67572021484375e-05,
+  "storage": {
+    "dense_fp16_bytes": 3087428608,
+    "noneligible_params": 233518592,
+    "total_bytes": 3087428608
+  },
+  "benchmark": {
+    "unit": "milliseconds",
+    "reps": 5,
+    "warmup": 2,
+    "batch_size": 1,
+    "note": "dense FP16 execution; zeros/fake-quantised weights are not accelerated",
+    "resident_weight_bytes": 3096866304,
+    "prefill_512": {
+      "mean_ms": 95.17849259991635,
+      "std_ms": 1.1280564481464048,
+      "median_ms": 95.39015700011078,
+      "min_ms": 93.58732000009695,
+      "reps": 5,
+      "all_ms": [
+        96.7349889997422,
+        95.39015700011078,
+        93.58732000009695,
+        94.26915099993494,
+        95.9108459996969
+      ]
+    },
+    "prefill_2048": {
+      "mean_ms": 405.36920140011716,
+      "std_ms": 1.9638247425104025,
+      "median_ms": 405.5789110002479,
+      "min_ms": 401.92279100028827,
+      "reps": 5,
+      "all_ms": [
+        401.92279100028827,
+        405.5789110002479,
+        404.968130999805,
+        406.6478240001743,
+        407.72835000007035
+      ]
+    },
+    "decode_64tok_after_512": {
+      "mean_ms": 1811.7068068000663,
+      "std_ms": 104.6758164428649,
+      "median_ms": 1768.5226870003135,
+      "min_ms": 1734.4993669998985,
+      "reps": 5,
+      "all_ms": [
+        1756.6167699997095,
+        1768.5226870003135,
+        1780.016729000181,
+        1734.4993669998985,
+        2018.878481000229
+      ],
+      "per_token_mean_ms": 28.307918856251035
+    },
+    "peak_allocated_bytes": 3240553984
+  },
+  "continuations": [
+    " -- The Malaysian government has announced that it will be launching a new 5G network in 2019, which will be the first 5G network in Southeast Asia. The network will be launched in 2019",
+    " was published in 2015.\nThe report says the coalition\u2019s record on the NHS was \u201cmixed\u201d and that the NHS was \u201cstill under pressure\u201d.\nThe report says the NHS was \u201cstill under pressure\u201d and that the",
+    " and 22 RBIs. Winker was the 2016 AL Rookie of the Year and was a finalist for the AL MVP award. He was also a finalist for the Silver Slugger Award. Winker was the ",
+    " lifts the barbell up and over her head. She then pulls the barbell up to her chest. She then pulls the barbell up to her shoulders. She then pulls the barbell up to her hips. She then pulls the bar",
+    " are seen fighting in the background. The video ends with a caption that says \"Sumo: A cartoon animation video is shown with people wandering around and rockets being shot. Two men are seen fighting in the background. The video ends with a"
+  ],
+  "achieved": {
+    "eligible_weights": 1310195712,
+    "nonzeros": 1310192798,
+    "zeros": 2914,
+    "nonzero_fraction": 0.9999977759047955,
+    "achieved_sparsity": 2.224095204488045e-06
+  },
+  "info": {}
+}

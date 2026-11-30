@@ -1,0 +1,4 @@
+position,evict_question_aware,evict_sink_recent,full_fp16,hybrid_fp16_int2,int4_k_channel,int4_token
+end,1.0,1.0,1.0,0.0,1.0,0.0
+middle,1.0,0.0,1.0,0.0,1.0,0.0
+start,1.0,0.0,1.0,0.0,1.0,0.0

@@ -1,0 +1,11 @@
+{
+ "intervention": "b3 = hybrid layers: 2 sliding-window (W=64) heads + 2 gated delta-rule heads (state dh x dh per head, independent of length).  Compared with window-only (same local heads) and dense.",
+ "prediction": {
+  "near": "b3 ~ window ~ dense (all queries within 63 tokens: the local heads suffice).",
+  "far": "window collapses to roughly chance (1/64) since 2-layer reach is 126 < 128; b3 > window clearly via the delta-rule state, but b3 < dense, degrading as K grows (state capacity dh=32 per head per layer).",
+  "ordering_expected_far_K16": "dense > b3 > window ~ sparse-or-linear",
+  "falsifier": "If b3 far accuracy is within 5 points of window at K=4, the recurrent heads are not storing key-value pairs."
+ },
+ "written_at": 1977.578198854,
+ "note": "written before any B3 test-set evaluation"
+}

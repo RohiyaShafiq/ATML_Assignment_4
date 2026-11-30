@@ -1,0 +1,4 @@
+distractors,evict_question_aware,evict_sink_recent,full_fp16,hybrid_fp16_int2,int4_k_channel,int4_token
+0,1.0,0.3333333333333333,1.0,0.0,1.0,0.0
+2,1.0,0.3333333333333333,1.0,0.0,1.0,0.0
+8,1.0,0.3333333333333333,1.0,0.0,1.0,0.0

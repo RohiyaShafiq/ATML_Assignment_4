@@ -1,0 +1,7 @@
+# Task 1 (pruning + quantization). Use the course environment lock for everything else.
+transformers==4.57.1
+huggingface_hub==0.36.2
+datasets>=3,<5
+# torch: install the build matching your CUDA runtime (Colab ships one).
+numpy
+matplotlib

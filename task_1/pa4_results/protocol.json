@@ -1,0 +1,65 @@
+{
+  "audit": {
+    "n_blocks": 28,
+    "n_eligible_matrices": 196,
+    "n_eligible_weights": 1310195712,
+    "n_total_unique_params": 1543714304,
+    "n_noneligible_params": 233518592,
+    "lm_head_tied_to_embeddings": true,
+    "noneligible_param_groups": [
+      "model.embed_tokens.weight",
+      "model.layers.*.input_layernorm.weight",
+      "model.layers.*.post_attention_layernorm.weight",
+      "model.layers.*.self_attn.k_proj.bias",
+      "model.layers.*.self_attn.q_proj.bias",
+      "model.layers.*.self_attn.v_proj.bias",
+      "model.norm.weight"
+    ],
+    "dense_fp16_bytes": 3087428608,
+    "shapes": {
+      "L00.q_proj": [
+        1536,
+        1536
+      ],
+      "L00.k_proj": [
+        256,
+        1536
+      ],
+      "L00.v_proj": [
+        256,
+        1536
+      ],
+      "L00.o_proj": [
+        1536,
+        1536
+      ],
+      "L00.gate_proj": [
+        8960,
+        1536
+      ],
+      "L00.up_proj": [
+        8960,
+        1536
+      ],
+      "L00.down_proj": [
+        1536,
+        8960
+      ]
+    }
+  },
+  "natural_zero_weights_in_pristine_model": 2914,
+  "hellaswag_task": {
+    "task": "hellaswag (re-implementation of lm-evaluation-harness convention, task version 1.0, 0-shot)",
+    "query": "preprocess(activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize())",
+    "choices": "preprocess(ending); continuation scored as ' ' + choice",
+    "acc": "argmax_i loglik_i",
+    "acc_norm": "argmax_i loglik_i / len(choice_text in characters)",
+    "tokenization": "context/whole encoded with add_special_tokens=False; continuation = whole[len(context_enc):]; trailing context spaces moved to continuation"
+  },
+  "eval_protocol": {
+    "ppl_window": 512,
+    "first_token_excluded": true,
+    "wikitext2_scored_tokens": 50000,
+    "c4_val_scored_tokens": 50000
+  }
+}
